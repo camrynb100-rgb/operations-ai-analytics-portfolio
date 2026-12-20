@@ -1,0 +1,14 @@
+event_id,trip_id,provider_category
+E001,T001,Flight
+E002,T001,Hotel
+E003,T002,Flight
+E004,T002,Hotel
+E005,T002,Transfer
+E006,T003,Hotel
+E007,T004,Flight
+E008,T004,Hotel
+E009,T004,Flight
+E010,T005,Flight
+E011,T005,Hotel
+E012,T006,Hotel
+E013,T006,Transfer

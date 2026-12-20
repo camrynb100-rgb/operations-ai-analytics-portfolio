@@ -1,0 +1,5 @@
+week_no,queue,forecast_contacts,actual_contacts
+6,Billing,3000,3550
+6,Account access,3200,3550
+6,Streaming issues,2500,2700
+6,Other,2100,2200
